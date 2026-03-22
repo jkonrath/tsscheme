@@ -15,6 +15,13 @@ A compact Scheme interpreter in TypeScript with an R5RS-flavored core.
 - `npm run dev -- examples.scm`
 - `npm run check`
 - `npm run build`
+- `npm test`
+
+## Compliance Testing
+
+- Executable R5RS-oriented coverage lives in `test/r5rs.test.js`
+- The tracked compliance checklist lives in [R5RS-COVERAGE.md](./R5RS-COVERAGE.md)
+- The checklist is intentionally explicit about `supported`, `partial`, and `unsupported` areas so the project does not overclaim conformance
 
 ## Notes
 
